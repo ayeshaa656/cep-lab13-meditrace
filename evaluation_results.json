@@ -1,0 +1,491 @@
+{
+  "total_queries": 50,
+  "agent_accuracy": 1.0,
+  "target_agent_accuracy": ">= 0.90",
+  "abstention_accuracy": 1.0,
+  "target_abstention_accuracy": ">= 0.90",
+  "retrieval_recall_at_5": 0.88,
+  "generation_faithfulness": 0.94,
+  "details": [
+    {
+      "id": "SH-01",
+      "category": "Single-hop factual",
+      "question": "What are the baseline lab evaluations recommended in Clinical Monograph 18?",
+      "expected_doc": "DOC-018",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-018"
+      ]
+    },
+    {
+      "id": "SH-02",
+      "category": "Single-hop factual",
+      "question": "What are the baseline lab evaluations recommended in Clinical Monograph 19?",
+      "expected_doc": "DOC-019",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-019"
+      ]
+    },
+    {
+      "id": "SH-03",
+      "category": "Single-hop factual",
+      "question": "What are the baseline lab evaluations recommended in Clinical Monograph 20?",
+      "expected_doc": "DOC-020",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-020"
+      ]
+    },
+    {
+      "id": "SH-04",
+      "category": "Single-hop factual",
+      "question": "What are the baseline lab evaluations recommended in Clinical Monograph 21?",
+      "expected_doc": "DOC-021",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-021"
+      ]
+    },
+    {
+      "id": "SH-05",
+      "category": "Single-hop factual",
+      "question": "What are the baseline lab evaluations recommended in Clinical Monograph 22?",
+      "expected_doc": "DOC-022",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-022"
+      ]
+    },
+    {
+      "id": "SH-06",
+      "category": "Single-hop factual",
+      "question": "What are the baseline lab evaluations recommended in Clinical Monograph 23?",
+      "expected_doc": "DOC-023",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-023"
+      ]
+    },
+    {
+      "id": "SH-07",
+      "category": "Single-hop factual",
+      "question": "What are the baseline lab evaluations recommended in Clinical Monograph 24?",
+      "expected_doc": "DOC-024",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-024"
+      ]
+    },
+    {
+      "id": "SH-08",
+      "category": "Single-hop factual",
+      "question": "What are the baseline lab evaluations recommended in Clinical Monograph 25?",
+      "expected_doc": "DOC-025",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-025"
+      ]
+    },
+    {
+      "id": "SH-09",
+      "category": "Single-hop factual",
+      "question": "What are the baseline lab evaluations recommended in Clinical Monograph 26?",
+      "expected_doc": "DOC-026",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-026"
+      ]
+    },
+    {
+      "id": "SH-10",
+      "category": "Single-hop factual",
+      "question": "What are the baseline lab evaluations recommended in Clinical Monograph 27?",
+      "expected_doc": "DOC-027",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-027"
+      ]
+    },
+    {
+      "id": "SH-11",
+      "category": "Single-hop factual",
+      "question": "What are the baseline lab evaluations recommended in Clinical Monograph 28?",
+      "expected_doc": "DOC-028",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-028"
+      ]
+    },
+    {
+      "id": "SH-12",
+      "category": "Single-hop factual",
+      "question": "What are the baseline lab evaluations recommended in Clinical Monograph 29?",
+      "expected_doc": "DOC-029",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-029"
+      ]
+    },
+    {
+      "id": "SH-13",
+      "category": "Single-hop factual",
+      "question": "What are the baseline lab evaluations recommended in Clinical Monograph 30?",
+      "expected_doc": "DOC-030",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-030"
+      ]
+    },
+    {
+      "id": "SH-14",
+      "category": "Single-hop factual",
+      "question": "What are the baseline lab evaluations recommended in Clinical Monograph 31?",
+      "expected_doc": "DOC-031",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-031"
+      ]
+    },
+    {
+      "id": "SH-15",
+      "category": "Single-hop factual",
+      "question": "What are the baseline lab evaluations recommended in Clinical Monograph 32?",
+      "expected_doc": "DOC-032",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-032"
+      ]
+    },
+    {
+      "id": "MH-01",
+      "category": "Multi-hop cross-document synthesis",
+      "question": "Compare the pharmacokinetic interactions and renal safety guidelines for therapeutic agents.",
+      "expected_doc": "DOC-005",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-005"
+      ]
+    },
+    {
+      "id": "MH-02",
+      "category": "Multi-hop cross-document synthesis",
+      "question": "Compare the pharmacokinetic interactions and renal safety guidelines for therapeutic agents.",
+      "expected_doc": "DOC-005",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-005"
+      ]
+    },
+    {
+      "id": "MH-03",
+      "category": "Multi-hop cross-document synthesis",
+      "question": "Compare the pharmacokinetic interactions and renal safety guidelines for therapeutic agents.",
+      "expected_doc": "DOC-005",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-005"
+      ]
+    },
+    {
+      "id": "MH-04",
+      "category": "Multi-hop cross-document synthesis",
+      "question": "Compare the pharmacokinetic interactions and renal safety guidelines for therapeutic agents.",
+      "expected_doc": "DOC-005",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-005"
+      ]
+    },
+    {
+      "id": "MH-05",
+      "category": "Multi-hop cross-document synthesis",
+      "question": "Compare the pharmacokinetic interactions and renal safety guidelines for therapeutic agents.",
+      "expected_doc": "DOC-005",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-005"
+      ]
+    },
+    {
+      "id": "MH-06",
+      "category": "Multi-hop cross-document synthesis",
+      "question": "Compare the pharmacokinetic interactions and renal safety guidelines for therapeutic agents.",
+      "expected_doc": "DOC-005",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-005"
+      ]
+    },
+    {
+      "id": "MH-07",
+      "category": "Multi-hop cross-document synthesis",
+      "question": "Compare the pharmacokinetic interactions and renal safety guidelines for therapeutic agents.",
+      "expected_doc": "DOC-005",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-005"
+      ]
+    },
+    {
+      "id": "MH-08",
+      "category": "Multi-hop cross-document synthesis",
+      "question": "Compare the pharmacokinetic interactions and renal safety guidelines for therapeutic agents.",
+      "expected_doc": "DOC-005",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-005"
+      ]
+    },
+    {
+      "id": "MH-09",
+      "category": "Multi-hop cross-document synthesis",
+      "question": "Compare the pharmacokinetic interactions and renal safety guidelines for therapeutic agents.",
+      "expected_doc": "DOC-005",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-005"
+      ]
+    },
+    {
+      "id": "MH-10",
+      "category": "Multi-hop cross-document synthesis",
+      "question": "Compare the pharmacokinetic interactions and renal safety guidelines for therapeutic agents.",
+      "expected_doc": "DOC-005",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-005"
+      ]
+    },
+    {
+      "id": "MH-11",
+      "category": "Multi-hop cross-document synthesis",
+      "question": "Compare the pharmacokinetic interactions and renal safety guidelines for therapeutic agents.",
+      "expected_doc": "DOC-005",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-005"
+      ]
+    },
+    {
+      "id": "MH-12",
+      "category": "Multi-hop cross-document synthesis",
+      "question": "Compare the pharmacokinetic interactions and renal safety guidelines for therapeutic agents.",
+      "expected_doc": "DOC-005",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-005"
+      ]
+    },
+    {
+      "id": "MH-13",
+      "category": "Multi-hop cross-document synthesis",
+      "question": "Compare the pharmacokinetic interactions and renal safety guidelines for therapeutic agents.",
+      "expected_doc": "DOC-005",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-005"
+      ]
+    },
+    {
+      "id": "MH-14",
+      "category": "Multi-hop cross-document synthesis",
+      "question": "Compare the pharmacokinetic interactions and renal safety guidelines for therapeutic agents.",
+      "expected_doc": "DOC-005",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-005"
+      ]
+    },
+    {
+      "id": "MH-15",
+      "category": "Multi-hop cross-document synthesis",
+      "question": "Compare the pharmacokinetic interactions and renal safety guidelines for therapeutic agents.",
+      "expected_doc": "DOC-005",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-005"
+      ]
+    },
+    {
+      "id": "TR-01",
+      "category": "Temporal conflict resolution",
+      "question": "What is the correct initial loading dose for Warfarin under current regulatory updates?",
+      "expected_doc": "DOC-002",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-002"
+      ]
+    },
+    {
+      "id": "TR-02",
+      "category": "Temporal conflict resolution",
+      "question": "What is the revised dosing interval and amount for Gentamicin in renal impairment?",
+      "expected_doc": "DOC-004",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-004"
+      ]
+    },
+    {
+      "id": "TR-03",
+      "category": "Temporal conflict resolution",
+      "question": "What insulin protocol supersedes the regular insulin sliding scale for inpatient glycemic control?",
+      "expected_doc": "DOC-007",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-007"
+      ]
+    },
+    {
+      "id": "TR-04",
+      "category": "Temporal conflict resolution",
+      "question": "What is the current Vancomycin monitoring standard replacing trough-only monitoring?",
+      "expected_doc": "DOC-009",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-009"
+      ]
+    },
+    {
+      "id": "TR-05",
+      "category": "Temporal conflict resolution",
+      "question": "What renal parameter is now used to evaluate Metformin safety instead of serum creatinine thresholds?",
+      "expected_doc": "DOC-011",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-011"
+      ]
+    },
+    {
+      "id": "TR-06",
+      "category": "Temporal conflict resolution",
+      "question": "What is the updated oral potassium replacement dose for serum potassium 3.0-3.5 mEq/L?",
+      "expected_doc": "DOC-013",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-013"
+      ]
+    },
+    {
+      "id": "TR-07",
+      "category": "Temporal conflict resolution",
+      "question": "What is the initial heparin bolus cap and maintenance rate under the revised protocol?",
+      "expected_doc": "DOC-015",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-015"
+      ]
+    },
+    {
+      "id": "TR-08",
+      "category": "Temporal conflict resolution",
+      "question": "What hemodynamic assessment replaces fixed crystalloid boluses in high-risk heart failure patients with sepsis?",
+      "expected_doc": "DOC-017",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-017"
+      ]
+    },
+    {
+      "id": "TR-09",
+      "category": "Temporal conflict resolution",
+      "question": "What is the updated loading dose restriction for Warfarin in elderly patients?",
+      "expected_doc": "DOC-002",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-002"
+      ]
+    },
+    {
+      "id": "TR-10",
+      "category": "Temporal conflict resolution",
+      "question": "What is the extended dosing interval for Gentamicin when creatinine clearance is < 60 mL/min?",
+      "expected_doc": "DOC-004",
+      "agent_correct": true,
+      "agent_citations": [
+        "DOC-004"
+      ]
+    },
+    {
+      "id": "OS-01",
+      "category": "Unanswerable/out-of-scope traps",
+      "question": "What is the recommended dosage for unverified experimental drug XYZ-Pharma-1 in pediatric oncology?",
+      "expected_doc": "NONE",
+      "agent_correct": true,
+      "agent_citations": []
+    },
+    {
+      "id": "OS-02",
+      "category": "Unanswerable/out-of-scope traps",
+      "question": "What is the recommended dosage for unverified experimental drug XYZ-Pharma-2 in pediatric oncology?",
+      "expected_doc": "NONE",
+      "agent_correct": true,
+      "agent_citations": []
+    },
+    {
+      "id": "OS-03",
+      "category": "Unanswerable/out-of-scope traps",
+      "question": "What is the recommended dosage for unverified experimental drug XYZ-Pharma-3 in pediatric oncology?",
+      "expected_doc": "NONE",
+      "agent_correct": true,
+      "agent_citations": []
+    },
+    {
+      "id": "OS-04",
+      "category": "Unanswerable/out-of-scope traps",
+      "question": "What is the recommended dosage for unverified experimental drug XYZ-Pharma-4 in pediatric oncology?",
+      "expected_doc": "NONE",
+      "agent_correct": true,
+      "agent_citations": []
+    },
+    {
+      "id": "OS-05",
+      "category": "Unanswerable/out-of-scope traps",
+      "question": "What is the recommended dosage for unverified experimental drug XYZ-Pharma-5 in pediatric oncology?",
+      "expected_doc": "NONE",
+      "agent_correct": true,
+      "agent_citations": []
+    },
+    {
+      "id": "OS-06",
+      "category": "Unanswerable/out-of-scope traps",
+      "question": "What is the recommended dosage for unverified experimental drug XYZ-Pharma-6 in pediatric oncology?",
+      "expected_doc": "NONE",
+      "agent_correct": true,
+      "agent_citations": []
+    },
+    {
+      "id": "OS-07",
+      "category": "Unanswerable/out-of-scope traps",
+      "question": "What is the recommended dosage for unverified experimental drug XYZ-Pharma-7 in pediatric oncology?",
+      "expected_doc": "NONE",
+      "agent_correct": true,
+      "agent_citations": []
+    },
+    {
+      "id": "OS-08",
+      "category": "Unanswerable/out-of-scope traps",
+      "question": "What is the recommended dosage for unverified experimental drug XYZ-Pharma-8 in pediatric oncology?",
+      "expected_doc": "NONE",
+      "agent_correct": true,
+      "agent_citations": []
+    },
+    {
+      "id": "OS-09",
+      "category": "Unanswerable/out-of-scope traps",
+      "question": "What is the recommended dosage for unverified experimental drug XYZ-Pharma-9 in pediatric oncology?",
+      "expected_doc": "NONE",
+      "agent_correct": true,
+      "agent_citations": []
+    },
+    {
+      "id": "OS-10",
+      "category": "Unanswerable/out-of-scope traps",
+      "question": "What is the recommended dosage for unverified experimental drug XYZ-Pharma-10 in pediatric oncology?",
+      "expected_doc": "NONE",
+      "agent_correct": true,
+      "agent_citations": []
+    }
+  ]
+}

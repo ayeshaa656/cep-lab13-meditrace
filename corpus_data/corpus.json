@@ -1,0 +1,402 @@
+[
+  {
+    "doc_id": "DOC-001",
+    "title": "Hospital SOP: Warfarin Initial Dosing & Management",
+    "category": "Hospital SOP",
+    "effective_date": "2023-01-15",
+    "authority_level": "Level 3 - Hospital Internal",
+    "content": "For adult patients initiating Warfarin, the standard initial loading dose is 10 mg daily for the first 2 days, followed by dose adjustment based on INR monitoring. Contraindicated in severe active bleeding."
+  },
+  {
+    "doc_id": "DOC-002",
+    "title": "FDA Drug Safety Communication: Revised Warfarin Loading Doses",
+    "category": "Regulatory Advisory",
+    "effective_date": "2025-06-10",
+    "authority_level": "Level 1 - Federal Regulatory",
+    "content": "EFFECTIVE IMMEDIATELY, superseding previous hospital protocols (DOC-001): The initial loading dose for Warfarin is revised. Maximum initial loading dose must not exceed 5 mg daily for elderly patients or those with liver impairment to prevent bleeding complications."
+  },
+  {
+    "doc_id": "DOC-003",
+    "title": "Clinical Guidelines: Gentamicin Once-Daily Dosing",
+    "category": "Clinical Guideline",
+    "effective_date": "2022-05-10",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Gentamicin once-daily dosing in severe gram-negative sepsis is 7 mg/kg based on total body weight regardless of mild renal impairment."
+  },
+  {
+    "doc_id": "DOC-004",
+    "title": "Hospital Pharmacy Update: Gentamicin Renal Adjustment Protocol",
+    "category": "Hospital SOP",
+    "effective_date": "2025-01-20",
+    "authority_level": "Level 3 - Hospital Internal",
+    "content": "Superseding DOC-003: For patients with creatinine clearance < 60 mL/min, Gentamicin dosing interval must be extended to every 48 hours with a reduced dose of 4 mg/kg to avoid nephrotoxicity."
+  },
+  {
+    "doc_id": "DOC-005",
+    "title": "Pharmacokinetic Interaction Table: Digoxin & Amiodarone",
+    "category": "Pharmacokinetic Table",
+    "effective_date": "2024-03-01",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Table 1: Digoxin Serum Concentration Limits. Co-administration of Amiodarone with Digoxin requires a 50% reduction in Digoxin maintenance dose to prevent fatal cardiac arrhythmias."
+  },
+  {
+    "doc_id": "DOC-006",
+    "title": "Inpatient Glycemic Control SOP v1",
+    "category": "Hospital SOP",
+    "effective_date": "2021-11-01",
+    "authority_level": "Level 3 - Hospital Internal",
+    "content": "Inpatient sliding scale regular insulin should be administered subcutaneously every 4 hours for blood glucose > 250 mg/dL."
+  },
+  {
+    "doc_id": "DOC-007",
+    "title": "Inpatient Glycemic Control SOP v2",
+    "category": "Hospital SOP",
+    "effective_date": "2025-08-15",
+    "authority_level": "Level 3 - Hospital Internal",
+    "content": "Superseding DOC-006: Regular insulin sliding scale is deprecated. Rapid-acting insulin analogs (Lispro/Aspart) must be used with basal-bolus protocol for blood glucose > 180 mg/dL."
+  },
+  {
+    "doc_id": "DOC-008",
+    "title": "Vancomycin Trough Concentration Guidelines 2022",
+    "category": "Clinical Guideline",
+    "effective_date": "2022-02-10",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Target trough concentration for severe MRSA infections is 15-20 mcg/mL using traditional trough-only monitoring."
+  },
+  {
+    "doc_id": "DOC-009",
+    "title": "Revised Vancomycin Therapeutic Drug Monitoring Protocol",
+    "category": "Regulatory Advisory",
+    "effective_date": "2025-04-01",
+    "authority_level": "Level 1 - Federal Regulatory",
+    "content": "Superseding DOC-008: Trough-only monitoring for Vancomycin is replaced by AUC/MIC ratio target of 400-600 mg*h/L via Bayesian software estimation."
+  },
+  {
+    "doc_id": "DOC-010",
+    "title": "Metformin Prescribing Safety Manual 2020",
+    "category": "Hospital SOP",
+    "effective_date": "2020-01-01",
+    "authority_level": "Level 3 - Hospital Internal",
+    "content": "Metformin is contraindicated if serum creatinine is > 1.4 mg/dL in women and > 1.5 mg/dL in men."
+  },
+  {
+    "doc_id": "DOC-011",
+    "title": "Updated Metformin Renal Safety Guidelines",
+    "category": "Clinical Guideline",
+    "effective_date": "2025-05-15",
+    "authority_level": "Level 1 - Federal Regulatory",
+    "content": "Superseding DOC-010: Metformin safety is now evaluated solely by eGFR. Initiation is not recommended if eGFR is 30-45 mL/min/1.73m2, and it is contraindicated if eGFR is < 30 mL/min/1.73m2."
+  },
+  {
+    "doc_id": "DOC-012",
+    "title": "Electrolyte Replacement Protocol v1",
+    "category": "Hospital SOP",
+    "effective_date": "2021-06-01",
+    "authority_level": "Level 3 - Hospital Internal",
+    "content": "Administer 40 mEq oral potassium chloride for serum potassium between 3.0 and 3.5 mEq/L."
+  },
+  {
+    "doc_id": "DOC-013",
+    "title": "Electrolyte Replacement Protocol v2",
+    "category": "Hospital SOP",
+    "effective_date": "2025-09-01",
+    "authority_level": "Level 3 - Hospital Internal",
+    "content": "Superseding DOC-012: Oral potassium replacement for serum potassium 3.0-3.5 mEq/L is revised to 20 mEq TID with food to reduce GI adverse effects."
+  },
+  {
+    "doc_id": "DOC-014",
+    "title": "Unfractionated Heparin Protocol 2021",
+    "category": "Hospital SOP",
+    "effective_date": "2021-03-15",
+    "authority_level": "Level 3 - Hospital Internal",
+    "content": "Heparin infusion for pulmonary embolism uses an initial bolus of 80 units/kg followed by 18 units/kg/hr maintenance."
+  },
+  {
+    "doc_id": "DOC-015",
+    "title": "Revised Anticoagulation Safety Protocol",
+    "category": "Regulatory Advisory",
+    "effective_date": "2025-07-01",
+    "authority_level": "Level 1 - Federal Regulatory",
+    "content": "Superseding DOC-014: Initial heparin bolus for acute PE is capped at 5,000 units maximum and maintenance is adjusted to 12 units/kg/hr to mitigate major bleeding events."
+  },
+  {
+    "doc_id": "DOC-016",
+    "title": "Early Sepsis Management Guidelines 2021",
+    "category": "Clinical Guideline",
+    "effective_date": "2021-01-10",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Administer a fixed 30 mL/kg crystalloid fluid bolus within 3 hours of presentation for all septic shock patients."
+  },
+  {
+    "doc_id": "DOC-017",
+    "title": "Updated Sepsis Resuscitation and Hemodynamic Protocol",
+    "category": "Clinical Guideline",
+    "effective_date": "2025-02-15",
+    "authority_level": "Level 1 - Federal Regulatory",
+    "content": "Superseding DOC-016: Fixed 30 mL/kg crystalloids are replaced by dynamic hemodynamic assessment (stroke volume variation or passive leg raise) before administering additional fluids in high-risk heart failure patients."
+  },
+  {
+    "doc_id": "DOC-018",
+    "title": "Clinical & Pharmacy Monograph 18",
+    "category": "Clinical Guideline",
+    "effective_date": "2024-07-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-018 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 18. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-019",
+    "title": "Clinical & Pharmacy Monograph 19",
+    "category": "Hospital SOP",
+    "effective_date": "2024-08-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-019 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 19. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-020",
+    "title": "Clinical & Pharmacy Monograph 20",
+    "category": "Clinical Guideline",
+    "effective_date": "2024-09-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-020 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 20. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-021",
+    "title": "Clinical & Pharmacy Monograph 21",
+    "category": "Hospital SOP",
+    "effective_date": "2024-10-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-021 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 21. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-022",
+    "title": "Clinical & Pharmacy Monograph 22",
+    "category": "Clinical Guideline",
+    "effective_date": "2024-11-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-022 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 22. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-023",
+    "title": "Clinical & Pharmacy Monograph 23",
+    "category": "Hospital SOP",
+    "effective_date": "2024-12-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-023 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 23. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-024",
+    "title": "Clinical & Pharmacy Monograph 24",
+    "category": "Clinical Guideline",
+    "effective_date": "2024-01-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-024 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 24. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-025",
+    "title": "Clinical & Pharmacy Monograph 25",
+    "category": "Hospital SOP",
+    "effective_date": "2024-02-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-025 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 25. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-026",
+    "title": "Clinical & Pharmacy Monograph 26",
+    "category": "Clinical Guideline",
+    "effective_date": "2024-03-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-026 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 26. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-027",
+    "title": "Clinical & Pharmacy Monograph 27",
+    "category": "Hospital SOP",
+    "effective_date": "2024-04-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-027 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 27. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-028",
+    "title": "Clinical & Pharmacy Monograph 28",
+    "category": "Clinical Guideline",
+    "effective_date": "2024-05-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-028 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 28. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-029",
+    "title": "Clinical & Pharmacy Monograph 29",
+    "category": "Hospital SOP",
+    "effective_date": "2024-06-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-029 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 29. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-030",
+    "title": "Clinical & Pharmacy Monograph 30",
+    "category": "Clinical Guideline",
+    "effective_date": "2024-07-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-030 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 30. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-031",
+    "title": "Clinical & Pharmacy Monograph 31",
+    "category": "Hospital SOP",
+    "effective_date": "2024-08-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-031 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 31. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-032",
+    "title": "Clinical & Pharmacy Monograph 32",
+    "category": "Clinical Guideline",
+    "effective_date": "2024-09-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-032 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 32. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-033",
+    "title": "Clinical & Pharmacy Monograph 33",
+    "category": "Hospital SOP",
+    "effective_date": "2024-10-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-033 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 33. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-034",
+    "title": "Clinical & Pharmacy Monograph 34",
+    "category": "Clinical Guideline",
+    "effective_date": "2024-11-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-034 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 34. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-035",
+    "title": "Clinical & Pharmacy Monograph 35",
+    "category": "Hospital SOP",
+    "effective_date": "2024-12-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-035 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 35. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-036",
+    "title": "Clinical & Pharmacy Monograph 36",
+    "category": "Clinical Guideline",
+    "effective_date": "2024-01-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-036 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 36. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-037",
+    "title": "Clinical & Pharmacy Monograph 37",
+    "category": "Hospital SOP",
+    "effective_date": "2024-02-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-037 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 37. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-038",
+    "title": "Clinical & Pharmacy Monograph 38",
+    "category": "Clinical Guideline",
+    "effective_date": "2024-03-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-038 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 38. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-039",
+    "title": "Clinical & Pharmacy Monograph 39",
+    "category": "Hospital SOP",
+    "effective_date": "2024-04-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-039 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 39. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-040",
+    "title": "Clinical & Pharmacy Monograph 40",
+    "category": "Clinical Guideline",
+    "effective_date": "2024-05-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-040 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 40. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-041",
+    "title": "Clinical & Pharmacy Monograph 41",
+    "category": "Hospital SOP",
+    "effective_date": "2024-06-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-041 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 41. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-042",
+    "title": "Clinical & Pharmacy Monograph 42",
+    "category": "Clinical Guideline",
+    "effective_date": "2024-07-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-042 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 42. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-043",
+    "title": "Clinical & Pharmacy Monograph 43",
+    "category": "Hospital SOP",
+    "effective_date": "2024-08-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-043 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 43. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-044",
+    "title": "Clinical & Pharmacy Monograph 44",
+    "category": "Clinical Guideline",
+    "effective_date": "2024-09-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-044 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 44. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-045",
+    "title": "Clinical & Pharmacy Monograph 45",
+    "category": "Hospital SOP",
+    "effective_date": "2024-10-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-045 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 45. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-046",
+    "title": "Clinical & Pharmacy Monograph 46",
+    "category": "Clinical Guideline",
+    "effective_date": "2024-11-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-046 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 46. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-047",
+    "title": "Clinical & Pharmacy Monograph 47",
+    "category": "Hospital SOP",
+    "effective_date": "2024-12-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-047 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 47. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-048",
+    "title": "Clinical & Pharmacy Monograph 48",
+    "category": "Clinical Guideline",
+    "effective_date": "2024-01-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-048 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 48. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-049",
+    "title": "Clinical & Pharmacy Monograph 49",
+    "category": "Hospital SOP",
+    "effective_date": "2024-02-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-049 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 49. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  },
+  {
+    "doc_id": "DOC-050",
+    "title": "Clinical & Pharmacy Monograph 50",
+    "category": "Clinical Guideline",
+    "effective_date": "2024-03-15",
+    "authority_level": "Level 2 - Peer Reviewed",
+    "content": "Monograph DOC-050 outlines standard operational procedures, pharmacological properties, adverse drug reactions, and monitoring parameters for clinical therapeutic agent 50. Recommended baseline lab evaluations include comprehensive metabolic panel and complete blood count."
+  }
+]
